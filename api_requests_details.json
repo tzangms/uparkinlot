@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://itaipeiparking.pma.gov.taipei/w1/GetNews",
+    "method": "POST",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "x-csrf-token": "CfDJ8Bhbdqtd4zBGno8xnPYQCyuJo7TYiqxzgD6HmywXhaqtBOK66TOn2UJVvfe8jJtCTCvznPPQQySZeyiLceG-Wb4qYEfC1Yyx13gM2mOj5gY3K7jUICgNZKuR7hwQZR72CiFsPPhF5HYiWpxaH8zV7Aw",
+      "referer": "https://itaipeiparking.pma.gov.taipei/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "url": "https://itaipeiparking.pma.gov.taipei/w1/GetParks/121.57428299999998/25.032209999999992/car/5",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "x-csrf-token": "CfDJ8Bhbdqtd4zBGno8xnPYQCyuJo7TYiqxzgD6HmywXhaqtBOK66TOn2UJVvfe8jJtCTCvznPPQQySZeyiLceG-Wb4qYEfC1Yyx13gM2mOj5gY3K7jUICgNZKuR7hwQZR72CiFsPPhF5HYiWpxaH8zV7Aw",
+      "referer": "https://itaipeiparking.pma.gov.taipei/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "url": "https://itaipeiparking.pma.gov.taipei/w1/GetParks/121.57428299999998/25.032209999999992/car/1",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "x-csrf-token": "CfDJ8Bhbdqtd4zBGno8xnPYQCyuJo7TYiqxzgD6HmywXhaqtBOK66TOn2UJVvfe8jJtCTCvznPPQQySZeyiLceG-Wb4qYEfC1Yyx13gM2mOj5gY3K7jUICgNZKuR7hwQZR72CiFsPPhF5HYiWpxaH8zV7Aw",
+      "referer": "https://itaipeiparking.pma.gov.taipei/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "url": "https://itaipeiparking.pma.gov.taipei/w1/GetRegion",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "x-csrf-token": "CfDJ8Bhbdqtd4zBGno8xnPYQCyuJo7TYiqxzgD6HmywXhaqtBOK66TOn2UJVvfe8jJtCTCvznPPQQySZeyiLceG-Wb4qYEfC1Yyx13gM2mOj5gY3K7jUICgNZKuR7hwQZR72CiFsPPhF5HYiWpxaH8zV7Aw",
+      "referer": "https://itaipeiparking.pma.gov.taipei/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  },
+  {
+    "url": "https://itaipeiparking.pma.gov.taipei/w1/UseRate/30",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "x-csrf-token": "CfDJ8Bhbdqtd4zBGno8xnPYQCyuJo7TYiqxzgD6HmywXhaqtBOK66TOn2UJVvfe8jJtCTCvznPPQQySZeyiLceG-Wb4qYEfC1Yyx13gM2mOj5gY3K7jUICgNZKuR7hwQZR72CiFsPPhF5HYiWpxaH8zV7Aw",
+      "referer": "https://itaipeiparking.pma.gov.taipei/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "post_data": null
+  }
+]
